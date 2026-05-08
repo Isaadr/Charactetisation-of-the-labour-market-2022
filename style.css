@@ -1,11 +1,28 @@
+.table-container {
+    width: 80%;         /* o el ancho que quieras */
+    margin: 0 auto;     /* centra todo el bloque */
+    text-align: center; /* centra el título */
+}
+
+.page-title {
+    font-family: Arial, sans-serif;
+    color: black;
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+
+}
+
 * {
-    margin: 0;
+    margin: 5px;
     padding: 0;
     box-sizing: border-box;
 }
 
 body {
     font-family: 'Courier New', Courier, monospace;
+    letter-spacing: 2px;
     color: black;
     line-height: 1;
     display: flex;
@@ -14,50 +31,51 @@ body {
 }
 
 table {
-    width: 800px;
-    margin-top: 100px;
+    width: 80%;
+    margin-top: 50px;
     border-collapse: collapse;
     font-size: 18px;
 }
 
 thead th {
     text-align: center;
-    color: rgb(61, 172, 138);
-    width: 25%;
+    color: rgb(51, 148, 119);
+    width: 15%;
+    font-size: 20px;
 
 }
 
 table {
     border-collapse: separate;
-    border-spacing: 0 10px;  /* vertical = 10px */
+    border-spacing: 0 50px;  /* vertical = 10px */
 }
 
 
 body {
     font-family: Arial, sans-serif;
     padding: 20px;
-    background-color: #f4f4f4;
+    background-color: #d7d7d7;
 }
 
 table {
     width: 100%;
     border-collapse: separate;     /* permite separación entre filas */
     border-spacing: 0 8px;         /* espacio vertical entre filas */
-    background: white;
+    background: rgb(255, 255, 255);
 }
 
 thead th {
-    background-color: #e6e6e6;
+    background-color: #eae9e9;
     font-weight: bold;
     text-align: center;
     padding: 10px;
-    border: 1px solid #bbb;
+    border: 1px solid #ffffff;
 }
 
 tbody th {
-    background-color: #fafafa;
+    background-color: #f8f8f8;
     text-align: left;
-    font-weight: bold;
+    font-weight: normal;
     padding: 10px;
 }
 
@@ -67,7 +85,7 @@ tbody td {
 }
 
 .section-row th.section-title {
-    background: none;
+    background-color: #eae9e9;
     padding: 25px 0 15px;
     font-size: 20px;
     text-align: center;
